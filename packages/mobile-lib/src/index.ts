@@ -11,3 +11,4 @@ export * from './types';
 export * from './validation';
 export * from './voice';
 export * from './state-machines';
+export * from './pdf';

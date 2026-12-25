@@ -47,5 +47,8 @@
     "react-native": "0.75.3",
     "ts-jest": "^29.4.11",
     "typescript": "5.0.4"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
   }
 }
